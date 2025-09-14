@@ -1,0 +1,8 @@
+﻿Rebuild started at 12:57...
+1>------ Rebuild All started: Project: Project1_vova, Configuration: Debug x64 ------
+1>Buba.cpp
+1>FileName.cpp
+1>Generating Code...
+1>Project1_vova.vcxproj -> C:\Users\User\source\repos\Project1_vova\x64\Debug\Project1_vova.exe
+========== Rebuild All: 1 succeeded, 0 failed, 0 skipped ==========
+========== Rebuild completed at 12:57 and took 03,320 seconds ==========
